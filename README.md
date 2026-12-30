@@ -51,4 +51,4 @@ SHA-256 `f89dd7248077409f3ba6f76021cae982f907cba05fb0c59d25be9c4e4f2216e0`
 
 ## Обратная связь
 
-Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, скиньте скриншот в комментариях под открытым постом перевода на Boosty (без регистрации на GitHub) или откройте [Issue на GitHub](https://github.com/neoru-droid/cairn-ru/issues/new?template=translation_fix.md), поправлю.
+Перевод сделан нейросетью и проверен в игре. Если нашли опечатку, неточный термин или обрезание строки, скиньте скриншот [в комментариях под постом на Boosty](https://boosty.to/cd_tixo/posts/b4d6da0c-cb82-4abd-b300-521e91447e0c?utm_source=github&utm_medium=readme_feedback&utm_campaign=cairn) (без регистрации на GitHub) или откройте [Issue на GitHub](https://github.com/neoru-droid/cairn-ru/issues/new?template=translation_fix.md), поправлю.
